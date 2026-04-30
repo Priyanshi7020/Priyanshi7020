@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Priyanshi Agrawal 👋
 
-<!--
-**Priyanshi7020/Priyanshi7020** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer · C++17 · High-Performance Systems**
 
-Here are some ideas to get you started:
+2+ years building and debugging enterprise C++ at Dassault Systèmes — large-scale codebases, multithreading, memory management, and mission-critical modules that can't afford to break.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ What I work with
+
+```cpp
+Languages  →  C++11/14/17 (primary), Java, TCL
+Core       →  Multithreading, Memory Management, RAII, Smart Pointers, STL, Design Patterns
+Tools      →  Visual Studio, Git, Azure DevOps, TFS
+Practices  →  Agile/Scrum, CI/CD, Code Reviews, Performance Profiling
+```
+
+---
+
+### 📌 Pinned Projects
+
+| Project | What it does |
+|--------|--------------|
+| [City Temperature Data Manipulation](#) | Cross-platform C++ app for automated temperature-threshold detection · ~40% faster anomaly detection via optimised STL |
+| [Environmental Quality Assessment Tool](#) | Modular C++ system to compute AQI/WQI indices with automated alerts · adopted by 3 team members |
+
+---
+
+### 📈 Impact at Dassault Systèmes
+
+- Resolved **~30%** of targeted Incident Reports per release cycle
+- Shipped Excel workflows serving **200+ users**, cutting manual effort by **~60%**
+- Refactored legacy code to modern C++11/14 across multiple production modules
+
+---
+
+### 🎓 Education
+
+**B.Tech · NIT Raipur** · CGPA **9.14/10** · Top 5% of cohort
+
+---
+
+### 📬 Let's connect
+
+Open to Software Engineer / SDE roles across India — product companies, high-performance systems, distributed infrastructure.
+
+- 💼 LinkedIn: https://linkedin.com/in/priyanshi-agrawal-4b759622b
+- 📩 Email: priyanshiagrawal8647@gmail.com
